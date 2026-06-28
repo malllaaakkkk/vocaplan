@@ -2,6 +2,11 @@
 
 VocaPlan is an AI-assisted daily planning web application built with PHP, MySQL, and vanilla JavaScript. It helps users turn natural voice notes into structured daily tasks, track progress, manage timers, attach images, review history, and export planner data.
 
+
+## Demo
+
+![VocaPlan demo](docs/demo/vocaplan-demo.gif)
+
 ## Overview
 
 The application is designed around a simple workflow:
