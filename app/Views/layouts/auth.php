@@ -11,7 +11,7 @@ $success = flash('success');
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="csrf-token" content="<?= e(Csrf::token()) ?>">
-    <title><?= e($title ?? 'SpeakPlan') ?> | SpeakPlan</title>
+    <title><?= e($title ?? 'VocaPlan') ?> | VocaPlan</title>
     <link rel="stylesheet" href="/assets/css/styles.css">
 </head>
 <body class="auth-page">
@@ -19,7 +19,7 @@ $success = flash('success');
         <section class="auth-panel">
             <a class="brand-mark" href="/">
                 <span class="brand-symbol">S</span>
-                <span>SpeakPlan</span>
+                <span>VocaPlan</span>
             </a>
             <?php if ($error): ?>
                 <div class="alert alert-error"><?= e($error) ?></div>

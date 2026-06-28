@@ -11,7 +11,7 @@ $success = flash('success');
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="csrf-token" content="<?= e(Csrf::token()) ?>">
-    <title><?= e($title ?? 'Dashboard') ?> | SpeakPlan</title>
+    <title><?= e($title ?? 'Dashboard') ?> | VocaPlan</title>
     <link rel="stylesheet" href="/assets/css/styles.css?v=<?= filemtime(BASE_PATH . '/public/assets/css/styles.css') ?>">
     <link rel="preconnect" href="https://cdn.jsdelivr.net">
 </head>

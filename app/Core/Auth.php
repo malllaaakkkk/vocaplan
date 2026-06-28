@@ -25,7 +25,7 @@ final class Auth
             return User::find((int) $_SESSION['user_id']);
         }
 
-        $remember = $_COOKIE['speakplan_remember'] ?? null;
+        $remember = $_COOKIE['vocaplan_remember'] ?? null;
         if (is_string($remember) && $remember !== '') {
             $user = User::findByRememberToken(hash('sha256', $remember));
             if ($user) {
@@ -57,7 +57,7 @@ final class Auth
         if ($remember) {
             $token = bin2hex(random_bytes(32));
             User::storeRememberToken($userId, hash('sha256', $token));
-            setcookie('speakplan_remember', $token, [
+            setcookie('vocaplan_remember', $token, [
                 'expires' => time() + 60 * 60 * 24 * 30,
                 'path' => '/',
                 'httponly' => true,
@@ -77,7 +77,7 @@ final class Auth
             $params = session_get_cookie_params();
             setcookie(session_name(), '', time() - 42000, $params['path'], $params['domain'], (bool) $params['secure'], (bool) $params['httponly']);
         }
-        setcookie('speakplan_remember', '', time() - 3600, '/');
+        setcookie('vocaplan_remember', '', time() - 3600, '/');
         session_destroy();
     }
 

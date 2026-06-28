@@ -1,6 +1,6 @@
-# SpeakPlan API Notes
+# VocaPlan API Notes
 
-SpeakPlan exposes JSON endpoints under `/api/*`. All mutating requests require a valid CSRF token sent as `X-CSRF-TOKEN`.
+VocaPlan exposes JSON endpoints under `/api/*`. All mutating requests require a valid CSRF token sent as `X-CSRF-TOKEN`.
 
 ## Bootstrap
 

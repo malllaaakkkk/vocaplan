@@ -1,4 +1,4 @@
-USE speakplan;
+USE vocaplan;
 
 INSERT INTO themes (name, slug, primary_color, accent_color, background_color, is_dark, created_at, updated_at) VALUES
 ('Light', 'light', '#2563eb', '#10a37f', '#f6f7fb', 0, NOW(), NOW()),

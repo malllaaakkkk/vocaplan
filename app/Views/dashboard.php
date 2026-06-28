@@ -2,7 +2,7 @@
     <aside class="sidebar">
         <a class="brand-mark app-brand" href="/">
             <span class="brand-symbol">S</span>
-            <span>SpeakPlan</span>
+            <span>VocaPlan</span>
         </a>
         <nav class="side-nav" aria-label="Primary">
             <button class="nav-item active" type="button" data-view="planner"><i data-lucide="layout-dashboard"></i><span>Planner</span></button>

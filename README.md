@@ -1,6 +1,6 @@
-# SpeakPlan
+# VocaPlan
 
-SpeakPlan is an AI-assisted daily planning web application built with PHP, MySQL, and vanilla JavaScript. It helps users turn natural voice notes into structured daily tasks, track progress, manage timers, attach images, review history, and export planner data.
+VocaPlan is an AI-assisted daily planning web application built with PHP, MySQL, and vanilla JavaScript. It helps users turn natural voice notes into structured daily tasks, track progress, manage timers, attach images, review history, and export planner data.
 
 ## Overview
 
@@ -12,7 +12,7 @@ The application is designed around a simple workflow:
 4. Gemini converts the note into organized planner tasks.
 5. The journal is cleared after successful task creation so the next plan starts cleanly.
 
-SpeakPlan focuses on day-by-day planning. Past days are treated as history and are protected from accidental new task creation.
+VocaPlan focuses on day-by-day planning. Past days are treated as history and are protected from accidental new task creation.
 
 ## Key Features
 
@@ -30,7 +30,7 @@ SpeakPlan focuses on day-by-day planning. Past days are treated as history and a
 
 ## AI Provider
 
-SpeakPlan uses Gemini by default.
+VocaPlan uses Gemini by default.
 
 ```env
 AI_PROVIDER=gemini
@@ -61,7 +61,7 @@ Never commit real API keys. Use `.env` locally and keep `.env.example` as a safe
 ## Project Structure
 
 ```text
-speakplan/
+vocaplan/
   app/
     Controllers/
     Core/
@@ -104,8 +104,8 @@ speakplan/
 1. Clone the repository.
 
 ```bash
-git clone https://github.com/your-username/speakplan.git
-cd speakplan
+git clone https://github.com/malllaaakkkk/vocaplan.git
+cd vocaplan
 ```
 
 2. Create the local environment file.
@@ -117,7 +117,7 @@ cp .env.example .env
 3. Update `.env` with your database credentials and Gemini API key.
 
 ```env
-DB_DATABASE=speakplan
+DB_DATABASE=vocaplan
 DB_USERNAME=root
 DB_PASSWORD=
 GEMINI_API_KEY=your_gemini_api_key_here
@@ -127,7 +127,7 @@ GEMINI_API_KEY=your_gemini_api_key_here
 
 ```bash
 mysql -u root -p < database/schema.sql
-mysql -u root -p speakplan < database/seed.sql
+mysql -u root -p vocaplan < database/seed.sql
 ```
 
 If your MySQL root user has no password, omit `-p`.

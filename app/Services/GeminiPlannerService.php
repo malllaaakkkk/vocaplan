@@ -31,7 +31,7 @@ final class GeminiPlannerService
         $priorityNames = array_values(array_map(static fn (array $item): string => (string) $item['name'], $context['priorities']));
 
         $instructions = implode("\n", [
-            'You convert natural speech into daily planner tasks for SpeakPlan.',
+            'You convert natural speech into daily planner tasks for VocaPlan.',
             'Extract clear actionable tasks only. Ignore filler words, repeated phrases, speech-recognition mistakes, and narration that is not an activity.',
             'Split one long voice note into separate tasks when it mentions separate activities, courses, meetings, errands, or family plans.',
             'Keep task titles short and concrete. Preserve important names such as course names, instructor names, platforms, and people.',

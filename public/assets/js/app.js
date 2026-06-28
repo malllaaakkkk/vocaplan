@@ -859,7 +859,7 @@
         renderNotifications();
 
         if (browser && window.Notification?.permission === 'granted') {
-            new Notification('SpeakPlan', { body: message });
+            new Notification('VocaPlan', { body: message });
         }
     }
 
@@ -1209,12 +1209,12 @@
     function rememberHistory(date) {
         const dates = getHistoryDates().filter((item) => item !== date);
         dates.unshift(date);
-        localStorage.setItem('speakplan.history', JSON.stringify(dates.slice(0, 20)));
+        localStorage.setItem('vocaplan.history', JSON.stringify(dates.slice(0, 20)));
     }
 
     function getHistoryDates() {
         try {
-            return JSON.parse(localStorage.getItem('speakplan.history') || '[]');
+            return JSON.parse(localStorage.getItem('vocaplan.history') || '[]');
         } catch {
             return [];
         }
